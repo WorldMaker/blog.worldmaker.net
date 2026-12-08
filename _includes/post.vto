@@ -15,6 +15,7 @@ layout: default.vto
 
   <hr />
 
+  {{ if !tags.includes('microblog') }}
   <aside id="comments">
     <script src="https://giscus.app/client.js"
         data-repo="WorldMaker/blog.worldmaker.net"
@@ -33,6 +34,7 @@ layout: default.vto
         async>
     </script>
   </aside>
+  {{ /if }}
 </article>
 
 {{ set nav_extra }}
@@ -56,6 +58,12 @@ layout: default.vto
   <div class="lx">
     <div class="lxcaption">Meta</div>
     <span>{{ meta }}</span>
+  </div>
+  {{ /if }}
+  {{ if mastodon }}
+  <div class="lx">
+    <div class="lxcaption">Mastodon</div>
+    <span>Edited from a <a href="{{ mastodon }}">thread on Mastodon</a></span>
   </div>
   {{ /if }}
   {{ if story_work }}

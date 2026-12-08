@@ -1,6 +1,7 @@
 ---
 title: "Get Woke, Go Broke, Catch Ghosts: On The Socioeconomic Debate for the Soul of Ghostbusters"
 tags: [ghostbusters, fanwank, films]
+mastodon: https://smeap.com/@max/117538501723761658
 ---
 
 We’ve got 10 years now and two follow up movies to look back on 2016’s

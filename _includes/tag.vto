@@ -11,5 +11,8 @@ layout: page.vto
         {{ set lastDate = date }}
       {{ /if }}
     <dd><a href="{{ post.url }}">{{ post.title }}</a></dd>
+    {{ if post.tags?.includes('microblog') }}
+    <dd><blockquote>{{ post.content |> md }}</blockquote></dd>
+    {{ /if }}
 {{ /for }}
 </dl>
