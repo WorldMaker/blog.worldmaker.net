@@ -1,6 +1,7 @@
 ---
 title: "The Two LLM Genders: Sycophants versus Gaslighters"
-tags: [gaming]
+tags: [gaming, tech]
+mastodon: https://smeap.com/@max/116880737803143586
 ---
 
 I've been trying a great many of the LLM-based "chat apps" and "games".
