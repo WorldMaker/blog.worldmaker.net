@@ -1,14 +1,7 @@
 ---
-title: "Disclosure Day and Movie Roulette: Gail Daughtry and the Celebrity Sex Pass"
+title: "Movie Roulette: Gail Daughtry and the Celebrity Sex Pass"
 tags: [movie-roulette, films]
 mastodon: https://smeap.com/@max/116836348735589714
----
-
-*Disclosure Day* felt like one of those 1930s-1960s Hugo Award winners
-that hasn’t aged well where “smart” people with extraordinary mental
-powers and super technology make extremely baroque and silly plans to do
-things their technology and powers should, you know, shortcut.
-
 ---
 
 Movie Roulette was the new David Wain/Ken Marino comedy
