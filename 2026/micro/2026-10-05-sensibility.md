@@ -1,10 +1,6 @@
 ---
-title: "Forgotten Island and Movie Roulette: Sense and Sensibility"
+title: "Movie Roulette: Sense and Sensibility"
 tags: [movie-roulette, films]
----
-
-*Forgotten Island* was excellent.
-
 ---
 
 Movie Roulette tonight was a sensible one. Namely *Sense and Sensibility*.

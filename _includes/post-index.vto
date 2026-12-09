@@ -51,11 +51,10 @@ layout: default.vto
         <dt>{{ date }}</dt>
         {{ set lastDate = date }}
       {{ /if }}
-        <dd>
-          <a href="{{ post.url }}">{{ post.title }}</a>
-        </dd>
         {{ if post.tags?.includes('microblog') }}
-        <dd><blockquote>{{ post.content |> md }}</blockquote></dd>
+        <dd><small><a href="{{ post.url }}">{{ post.title }}</a></small><blockquote>{{ post.content |> md }}</blockquote></dd>
+        {{ else }}
+        <dd><a href="{{ post.url }}">{{ post.title }}</a></dd>
         {{ /if }}
     {{ /for }}
   </dl>
