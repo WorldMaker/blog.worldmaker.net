@@ -1,19 +1,62 @@
 ---
-layout: page.vto
+layout: default.vto
 ---
 
-<dl class="content">
-{{ set lastDate = null }}
-{{ for post of search.pages(`type=post ${tag}`, 'date=desc') }}
-      {{ set date = new Date(post.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) }}
-      {{ if lastDate != date }}
-        <dt>{{ date }}</dt>
-        {{ set lastDate = date }}
-      {{ /if }}
-    {{ if post.tags?.includes('microblog') }}
-    <dd><small><a href="{{ post.url }}">{{ post.title }}</a></small><blockquote>{{ post.content |> md }}</blockquote></dd>
+<article id="co" class="home">
+
+{{ if pagination.totalPages > 1 }}
+<nav class="pagination" role="navigation" aria-label="pagination">
+  {{ if pagination.previous }}
+    <a class="pagination-previous" href="{{ pagination.previous }}">&#x25C4; Prev</a>
+  {{ else }}
+    <a class="pagination-previous is-disabled" href="#">&#x25C4; Prev</a>
+  {{ /if }}
+  
+  {{ if pagination.next }}
+    <a class="pagination-next" href="{{ pagination.next }}">Next &#x25BA;</a>
+  {{ else }}
+    <a class="pagination-next is-disabled" href="#">Next &#x25BA;</a></li>
+  {{ /if }}
+
+  <ul class="pagination-list">
+  {{ for page of pagination.totalPages }}
+    {{ if page == pagination.page }}
+      <li><a class="pagination-link is-current" href="#">{{ page }}</a></li>
+    {{ else if page == 1 }}
+      <li><a class="pagination-link" href="/tag/{{ tag }}/">{{ page }}</a></li>
     {{ else }}
-    <dd><a href="{{ post.url }}">{{ post.title }}</a></dd>
+      <li><a class="pagination-link" href="/tag/{{ tag }}/{{ page }}/">{{ page }}</a></li>
     {{ /if }}
-{{ /for }}
-</dl>
+  {{ /for }}
+  </ul>
+</nav>
+{{ /if }}
+
+  <dl class="content">
+  {{ set lastDate = null }}
+  {{ for post of results }}
+        {{ set date = new Date(post.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) }}
+        {{ if lastDate != date }}
+          <dt>{{ date }}</dt>
+          {{ set lastDate = date }}
+        {{ /if }}
+      {{ if post.tags?.includes('microblog') }}
+      <dd><small><a href="{{ post.url }}">{{ post.title }}</a></small><blockquote>{{ post.content |> md }}</blockquote></dd>
+      {{ else }}
+      <dd><a href="{{ post.url }}">{{ post.title }}</a></dd>
+      {{ /if }}
+  {{ /for }}
+  </dl>
+</article>
+
+
+{{ set nav_extra }}
+  {{ if pagination.next }}
+    <a class="button is-primary" href="{{ pagination.next }}">Next Page</a>
+  {{ /if }}
+  {{ if pagination.previous }}
+    <a class="button is-primary" href="{{ pagination.previous }}">Prev Page</a>
+  {{ /if }}
+{{ /set }}
+
+{{ include "navbar.vto" }}

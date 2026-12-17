@@ -1,5 +1,6 @@
 ---
 title: Composite Radial Progress Demo
+tags: [coding, tech, compradprog]
 ---
 
 [Composite Radial Progress Demo](http://worldmaker.net/compradprog/)
