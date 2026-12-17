@@ -66,6 +66,12 @@ layout: default.vto
     <span>Edited from a <a href="{{ mastodon }}">thread on Mastodon</a></span>
   </div>
   {{ /if }}
+  {{ if twitter }}
+  <div class="lx">
+    <div class="lxcaption">Twitter</div>
+    <span>Edited from a dead Twitter thread</span>
+  </div>
+  {{ /if }}
   {{ if story_work }}
     {{ set size = search.pages(`story_work=${story_work}`).length }}
     {{ for work of search.pages('type=work') }}
